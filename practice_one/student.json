@@ -1,0 +1,7 @@
+[
+    {"id": 1, "name": "Ravi", "math": 85, "science": 90},
+    {"id": 2, "name": "Anu", "math": null, "science": 95},
+    {"id": 3, "name": "Kiran", "math": 78, "science": null},
+    {"id": 4, "name": "Sita", "math": 92, "science": 88},
+    {"id": 5, "name": "Rahul", "math": null, "science": null}
+]

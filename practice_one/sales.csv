@@ -1,0 +1,6 @@
+id,product,price,quantity
+1,Apple,50,3
+2,Banana,30,NaN
+3,Orange,NaN,4
+4,Mango,60,2
+5,Grapes,55,NaN

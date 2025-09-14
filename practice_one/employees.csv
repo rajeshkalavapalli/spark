@@ -1,0 +1,9 @@
+id,name,department,salary,city
+1,Rajesh,IT,75000,Pune
+2,Anu,HR,60000,Delhi
+3,Ram,Finance,80000,Mumbai
+4,Ravi,IT,90000,Pune
+5,Sneha,Finance,85000,Bangalore
+6,Kiran,HR,70000,
+7,Amit,IT,,Hyderabad
+8,Meera,Finance,78000,Pune

@@ -1,0 +1,6 @@
+[
+  {"name": "Rajesh", "marks": 40, "subject": "Math"},
+  {"name": "Divya", "marks": 70, "subject": "Science"},
+  {"name": "Sanvi", "marks": 90, "subject": "English"},
+  {"name": "Anu", "marks": 30, "subject": "Math"}
+]
